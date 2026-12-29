@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a7c82881-1b5b-5fca-97c6-a104fbb6d37a">
+  <producedTypes>
+    <objectType typeId="c45095ea-7b3b-50f7-962f-4fdbac7ea787" valueTypeId="aa6f03f5-77c7-5424-a979-4e5268e6c890"/>
+    <refType typeId="1debb27c-aadd-5c20-8331-682ea37a7bbd" valueTypeId="9b2828a1-198b-5108-ad1e-5811e7b0bbe5"/>
+    <selectionType typeId="c8e5960a-f605-5a2e-a346-ac0090d2f228" valueTypeId="bb2647b5-8a43-5f29-8992-e16569a2f860"/>
+    <listType typeId="9e762942-23ee-5409-8e19-5f002607d285" valueTypeId="383c1925-28a4-5060-a5ec-4e57d5183508"/>
+    <managerType typeId="6a17fdd9-ea6e-5cbc-a168-f0b01ba2701e" valueTypeId="8bf4ca3b-6938-5bb1-9d18-0ca077cc48c1"/>
+  </producedTypes>
+  <name>Счета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Счета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Счета.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Счета.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>80</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
