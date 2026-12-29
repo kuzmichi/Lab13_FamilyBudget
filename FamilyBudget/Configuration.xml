@@ -32,8 +32,13 @@
 			</xr:ContainedObject>
 		</InternalInfo>
 		<Properties>
-			<Name>Конфигурация</Name>
-			<Synonym/>
+			<Name>FamilyBudget</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Семейный бюджет • BYN</v8:content>
+				</v8:item>
+			</Synonym>
 			<Comment/>
 			<NamePrefix/>
 			<ConfigurationExtensionCompatibilityMode>Version8_3_27</ConfigurationExtensionCompatibilityMode>
@@ -44,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version/>
+			<Version>1.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -245,6 +250,19 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>ФинансыСемьи</Subsystem>
+			<Subsystem>Аналитика</Subsystem>
+			<CommonModule>Финансы</CommonModule>
+			<Catalog>Счета</Catalog>
+			<Catalog>Категории</Catalog>
+			<Document>Операция</Document>
+			<Document>ПереводМеждуСчетами</Document>
+			<Report>ОтчетПоКатегориям</Report>
+			<Report>СальдоНаДату</Report>
+			<Report>БюджетНаМесяц</Report>
+			<InformationRegister>ПланыРасходов</InformationRegister>
+			<AccumulationRegister>ОстаткиНаСчетах</AccumulationRegister>
+			<AccumulationRegister>ОборотыПоКатегориям</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
