@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d180914a-32e0-5cae-95dc-386dcf950e06">
+  <producedTypes>
+    <objectType typeId="7e83805a-9e91-53f5-a7cc-dd5f0dc6e0f1" valueTypeId="6619e6bd-491d-50df-8259-7773ad5a3ef1"/>
+    <managerType typeId="1ed53403-2147-59a3-8ccf-d59b31664e01" valueTypeId="0a8c0bef-45f2-5381-872f-5d1919a48d25"/>
+  </producedTypes>
+  <name>СальдоНаДату</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сальдо на дату</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.СальдоНаДату.Form.Форма</defaultForm>
+  <forms uuid="1eb6d06d-ff7f-5bea-9b2e-e766a20f63ea">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сальдо на дату</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+</mdclass:Report>
