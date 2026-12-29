@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="803de43b-0cba-5442-aa6c-977f403f5fff">
+  <producedTypes>
+    <selectionType typeId="76e9a3ff-0357-58e3-a7c0-f8d0f9bb00ca" valueTypeId="9d40d4cd-77fa-5f4c-9fa3-e80397798d37"/>
+    <listType typeId="72ed84c8-af64-52b6-95ca-1c25d3e939bf" valueTypeId="10f1b8d1-c9aa-511f-8b11-eeaa26d538fc"/>
+    <managerType typeId="b4dd4c97-60e4-5ff4-a18b-13e6abe40d41" valueTypeId="7650ea6d-f8e8-5364-9760-6529e3f271bb"/>
+    <recordSetType typeId="160b0f61-cca3-589e-83ba-55b5f06e501c" valueTypeId="d3a00a33-3561-5b7b-8e01-d276aae846b3"/>
+    <recordKeyType typeId="0a696d3a-f804-5c6d-b479-34eb78f50406" valueTypeId="1af92554-2dc4-5d06-aaef-355f1bd334a5"/>
+    <recordType typeId="ccd3d569-0b16-5bcd-a254-f850800b703c" valueTypeId="4a564dfc-44aa-59ae-8ed4-1608d18b198b"/>
+    <recordManagerType typeId="ec62fd3a-048b-579f-bc06-7f1b348f9ff0" valueTypeId="36f4e5f0-fe05-57e2-aab9-cdfcba7d049a"/>
+  </producedTypes>
+  <name>ПланыРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Планы расходов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="07b7f234-9856-5e83-a40f-cfbc2ab77a1f">
+    <name>Лимит</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лимит, BYN</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="e92b0661-2a53-5286-ab52-3b3c1eab20fd">
+    <name>Категория</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Категории</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

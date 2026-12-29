@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c461560-28e5-56f3-875b-83b9f8e1bbf6">
+  <producedTypes>
+    <objectType typeId="afb66bdd-e9df-5151-bf21-5df9e090dfa8" valueTypeId="3cf50f66-2f0b-5ccc-8bd4-82617c2b1b1d"/>
+    <refType typeId="a89c79e9-3950-59a2-91e0-9704366ee105" valueTypeId="bdf9b0c5-4dc9-5892-b426-a9ad916d3b2b"/>
+    <selectionType typeId="f9eff982-da9c-5f8b-93c5-2a3a41310980" valueTypeId="01c964f7-2415-5634-91f4-f703ec6c9e0a"/>
+    <listType typeId="aaf238fa-904a-5107-b748-95ea0cfba0ef" valueTypeId="f71ed2e3-163c-522e-ba2e-41769f5eea33"/>
+    <managerType typeId="33094716-bc8d-5353-bc19-103dcc74a0be" valueTypeId="72aa460d-d217-5eab-8c51-3ed70b8baf73"/>
+  </producedTypes>
+  <name>ПереводМеждуСчетами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перевод между счетами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПереводМеждуСчетами.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <realTimePosting>Deny</realTimePosting>
+  <registerRecordsDeletion>AutoDelete</registerRecordsDeletion>
+  <registerRecords>AccumulationRegister.ОстаткиНаСчетах</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="915d30a9-a625-56ff-900c-61d0b780e882">
+    <name>Откуда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Откуда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Счета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dcd16afb-eea0-560d-a42c-ebb3dc809e77">
+    <name>Куда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Счета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3d5f0648-aa43-54e5-9435-6b5fb4610c74">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма, BYN</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>
