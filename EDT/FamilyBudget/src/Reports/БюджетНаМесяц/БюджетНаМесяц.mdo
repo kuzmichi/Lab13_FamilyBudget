@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69b064b4-99e8-507e-b715-28758dd55389">
+  <producedTypes>
+    <objectType typeId="6c3c15d1-cbf9-5961-bc6f-11efe2108c3e" valueTypeId="d1146225-5374-5920-a6bc-f549912b9653"/>
+    <managerType typeId="9ce0dfcf-565a-540d-af3a-d13c74d9b6e0" valueTypeId="764228d7-33ff-520a-9b05-c242cd11e05a"/>
+  </producedTypes>
+  <name>БюджетНаМесяц</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бюджет на месяц</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.БюджетНаМесяц.Form.Форма</defaultForm>
+  <forms uuid="c683bffa-c237-5eb7-8309-d4f8408ab252">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бюджет на месяц</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+</mdclass:Report>

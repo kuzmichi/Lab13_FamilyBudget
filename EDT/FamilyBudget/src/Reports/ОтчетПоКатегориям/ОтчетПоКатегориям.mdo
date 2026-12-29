@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="57e66290-261d-594f-95ad-5ae4a5c17ac1">
+  <producedTypes>
+    <objectType typeId="a9e94d34-797f-5ea1-b956-1be4b20af373" valueTypeId="d6bad593-66ce-53d7-834a-685a5594dff9"/>
+    <managerType typeId="511bfe5a-fc71-585a-a462-d9209a0ab604" valueTypeId="48fb8623-4e4e-53d7-98ab-e7a9b064fc1c"/>
+  </producedTypes>
+  <name>ОтчетПоКатегориям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчёт по категориям</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ОтчетПоКатегориям.Form.Форма</defaultForm>
+  <forms uuid="b713340f-4680-508a-8805-773d0ddbd306">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отчёт по категориям</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+</mdclass:Report>
